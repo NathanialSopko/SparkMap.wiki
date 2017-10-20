@@ -39,17 +39,19 @@ Team member roles:
 
 On Boarding:
 1. Download android studio [here](https://developer.android.com/studio/index.html)
-2. Go to the VCS tab
+2. Go to the VCS tab, or skip to 3 if you are viewing the 'Welcome to Android Studio Window'
 3. Go to checkout from version control
 4. Select GitHub
-5)Login with GitHub account
-6)Enter the repo link https://github.com/NateSopko798/SparkMap.git
-7)Select clone
-8)Go to VCS again
-9)Select Git
-10)Select branches
-11)In remote branches select origin/develop
-12)Then select checkout as new local branch
-13)Name the branch as desired
-14)Select the green play button to run the code on an android phone or one of the provided emulators
-15)Now you will be testing on your own branch off of develop and will be able to add functionality as you please.
+5. Login with GitHub account
+6. Enter the repo link https://github.com/NateSopko798/SparkMap.git
+7. Select clone
+8. Go to VCS again
+9. Select Git
+10. Select branches
+11. In remote branches select whichever branch is desired and begin to code/skip to step 14. Or, choose origin/develop.
+12. Then select checkout as new local branch
+13. Name the branch as desired
+14. Begin to code! When ready to run the app, proceed with the below instructions.
+15. If you already have an emulator set up, go immediately to step 16. If not, press the play button, and select 'create a new virtual device' in the pop up window. Work through the steps provided in the window to create a new emulator. 
+16. Select the tools tab from the toolbar and click the following: Tools--> Android--> SDK Manager. In the pop up, select the 'SDK Tools' tab located in the center of the window. Check the box labeled 'Google Play Services'. Apply, and press ok. Your emulator should now run the application properly. 
+17. Select the green play button to run on the emulator you just created, and test the application.
