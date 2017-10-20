@@ -36,3 +36,20 @@ Team member roles:
 7. Functionality for posting a spark (will be built into floating action buttons)
 8. (Add on feature pending) Functionality for loading in picture sparks
 9. (Add on feature pending) Functionality for loading in video sparks
+
+On Boarding:
+1)Download android studio [here](https://developer.android.com/studio/index.html)
+2)Go to the VCS tab
+3)Go to checkout from version control
+4)Select GitHub
+5)Login with GitHub account
+6)Enter the repo link https://github.com/NateSopko798/SparkMap.git
+7)Select clone
+8)Go to VCS again
+9)Select Git
+10)Select branches
+11)In remote branches select origin/develop
+12)Then select checkout as new local branch
+13)Name the branch as desired
+14)Select the green play button to run the code on an android phone or one of the provided emulators
+15)Now you will be testing on your own branch off of develop and will be able to add functionality as you please.
