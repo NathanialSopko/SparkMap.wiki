@@ -37,7 +37,7 @@ Team member roles:
 8. (Add on feature pending) Functionality for loading in picture sparks
 9. (Add on feature pending) Functionality for loading in video sparks
 
-On Boarding:
+*On Boarding:
 1)Download android studio [here](https://developer.android.com/studio/index.html)
 2)Go to the VCS tab
 3)Go to checkout from version control
